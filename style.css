@@ -1,0 +1,352 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f9;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1f1f1f;
+    padding: 10px 20px;
+}
+
+.navbar a {
+    color: #d6d6d6;
+    text-decoration:none;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.mainHeading {
+    color: #ffffff;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+
+.heading {
+    background: #214e7e;
+    color: white;
+    padding: 40px;
+}
+
+.heading h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+
+.outer{
+    padding: 20px;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+.summary h2,.tools-header,
+.Charts h2{
+    margin-bottom: 10px;
+    padding: 5px;
+    font-weight: 600;
+    background-color: #7c7c7c37;
+    
+}
+.tools-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.summary-table-wrapper {
+    margin-bottom: 30px;
+}
+
+.summary-cards-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.summary-cards-row .card{
+    cursor: pointer;
+    transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+        
+}
+.summary-cards-row .card:hover {
+    transform: translateY(-3px) translateX(3px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+    background-color: #104c7e;
+}
+
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.summary-table th {
+    background: #7ba3f9;
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.summary-table td {
+    padding: 10px;
+    border-top: 1px solid #e0e0e0;
+    font-size: 13px;
+}
+
+.positive {
+    color: green;
+    font-weight: 600;
+}
+
+.negative {
+    color: red;
+    font-weight: 600;
+}
+
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.card {
+    background: #2b7cd3;
+    color: white;
+    padding: 20px;
+    position: relative;
+    cursor: pointer;
+}
+.card h3 {
+    margin: 0 0 5px 0;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.card .tool-close{
+    position: absolute;
+    top: 12px;
+    right: 14px;
+
+    font-size: 15px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.card .tool-close:hover{
+    color: #ffffff;
+    transform: scale(1.15);
+}
+
+.card .arrow {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    font-size: 18px;
+}
+
+.tools {
+  padding: 20px 0;
+}
+
+.tools h2 {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.tool-card {
+  position: relative;
+  height: 150px;
+  padding: 10px;
+
+  background: linear-gradient(135deg, #1f6fb2, #2b7cd3);
+
+  color: #ffffff;
+  cursor: pointer;
+
+  display: grid;
+  flex-direction: column;
+  justify-content: center;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-3px);
+  background: #104c7e;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.tool-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tool-card p {
+  margin: 0;
+  font-size: 11px;
+  opacity: 0.9;
+  max-width: 90%;
+}
+
+.tool-card .tool-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+
+    font-size: 15px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.tool-card .tool-close:hover {
+    color: #ffffff;
+    transform: scale(1.15);
+}
+
+.tool-card .arrow {
+  position: absolute;
+  bottom: 18px;
+  right: 22px;
+  font-size: 22px;
+  opacity: 0.85;
+}
+
+
+.chart-wrapper {
+    height: 400px;   
+}
+
+#liftChart {
+    width: 100%;
+    height: 100%;
+}
+
+
+#foot {
+    text-align: right;
+    font-size: 15px;
+}
+
+.popup-overlay {
+    display: none;              
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+
+    align-items: center;       
+    justify-content: center;
+}
+
+.popup-box {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+}
+
+.popup-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.popup-actions button {
+    padding: 8px 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#continueBtn {
+    background: #0078d4;
+    color: white;
+}
+
+#cancelBtn {
+    background: #ccc;
+}
+
+#settingsIcon {
+    cursor: pointer;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+#removedCardsList div {
+    padding: 8px;
+    margin-bottom: 6px;
+    background: #f4f6f9;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#removedCardsList div:hover {
+    background: #dbe9ff;
+}
+
+#removedCardsList {
+    display: flex;
+    flex-direction: column;   
+    gap: 8px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.restore-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: #f6f8fb;
+    cursor: pointer;
+}
+
+.restore-item:hover {
+    background: #e7f0ff;
+}
+
+.restore-item input[type="checkbox"] {
+    transform: scale(1.05);
+    cursor: pointer;
+}

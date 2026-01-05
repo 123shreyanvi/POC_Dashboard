@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Whole Page Side By Side</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="navleft">
+        <span class="mainHeading">Whole Page Side By Side</span>
+    </div>
+    <div class="navright">
+        <a href="Results.html" target="_blank">Results</a>
+        <a href="NewExp.html" target="_blank">New Experiment</a>
+        <a href="comapre.html" target="_blank">Compare </a>
+        <a href="Status.html" target="_blank">Status</a>
+        <a href="wiki.html" target="_blank">Wiki</a>
+    </div>
+</nav>
+
+
+<header class="heading">
+    <h1>Welcome to Whole Page Side By Side</h1>
+</header>
+
+<div class="outer">
+
+    
+    <section class="summary">
+        <h2>Summary</h2>
+
+        <div class="summary-table-wrapper">
+            <table class="summary-table">
+                <thead >
+                    <tr>
+                        <th>Market</th>
+                        <th>Device</th>
+                        <th>Lift Score</th>
+                        <th>Num Issues</th>
+                        <th>Weak Signals</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="https://flagcdn.com/w20/un.png" align="middle"> &nbsp;Global</td>
+                        <td>Desktop</td>
+                        <td class="positive">+2.23 (Oct)</td>
+                        <td>1/9</td>
+                        <td>12/5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://flagcdn.com/w20/un.png" align="middle"> &nbsp;Global</td>
+                        <td>Mobile</td>
+                        <td class="negative">-0.54 (Oct)</td>
+                        <td>1/31</td>
+                        <td>1/10</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://flagcdn.com/w20/us.png" alt="US" align="middle">
+                            &nbsp; en-US</td>
+                        <td>Desktop</td>
+                        <td class="negative">-5.28 (Oct)</td>
+                        <td>1/9</td>
+                        <td>12/5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://flagcdn.com/w20/us.png" alt="US" align="middle">
+                            &nbsp; en-US</td>
+                        <td>Mobile</td>
+                        <td class="negative">-2.44 (Oct)</td>
+                        <td>1/31</td>
+                        <td>1/10</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        
+        <div class="summary-cards-row">
+            <div class="card">
+                <span class="tool-close">&#215;</span>
+                <h3>Global Dashboard</h3>
+                <p>Drill down WPSBS global results</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="card">
+                <span class="tool-close">&#215;</span>
+                <h3>Dashboard</h3>
+                <p>Drill down into experiment results</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+        </div>
+
+    </section>
+
+   
+    <section class="tools">
+        <div class="tools-header">
+            <h2>Tools</h2>
+            <span id="settingsIcon">⚙</span>
+        </div>
+
+        <div class="tools-grid">
+
+            <div class="tool-card" data-card-id="new-experiment">
+                <span class="tool-close">&#215;</span>
+                <h3>New Experiment</h3>
+                <p>Start a new WPSBS experiment.</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="tool-card" data-card-id="pwpsbs-submission">
+                <span class="tool-close">&#215;</span>
+                <h3>pWPSBS Submission</h3>
+                <p>Submit PWPSBS experiment details.</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="tool-card" data-card-id="serp-validator">
+                <span class="tool-close">&#215;</span>
+                <h3>SERP Validator</h3>
+                <p>Test rights, intent signals and other checks.</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="tool-card" data-card-id="compare-experiments">
+                <span class="tool-close">&#215;</span>
+                <h3>Compare Experiments</h3>
+                <p>Compare two experiments side by side.</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="tool-card" data-card-id="feature-coverage">
+                <span class="tool-close">&#215;</span>
+                <h3>Feature Coverage</h3>
+                <p>View feature coverage across experiments.</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="tool-card" data-card-id="experiment-status">
+                <span class="tool-close">&#215;</span>
+                <h3>Experiment Status</h3>
+                <p>Track current experiment progress.</p>
+                <span class="arrow">&#8594;</span>
+            </div>
+
+            <div class="tool-card" data-card-id="query-sets-viewer">
+                <span class="tool-close">&#215;</span>
+                <h3>Query Sets Viewer</h3>
+                <p>View and manage query sets.</p>
+                <span class="arrow">→</span>
+            </div>
+
+            <div class="tool-card" data-card-id="track-team-balance">
+                 <span class="tool-close">&#215;</span>
+                <h3>Track Team Balance</h3>
+                <p>Check team workload balance.</p>
+                <span class="arrow">→</span>
+            </div>
+
+            <div class="tool-card" data-card-id="uhrs-status">
+                <span class="tool-close">&#215;</span>
+                <h3>UHRS Experiment <br>Status</h3>
+                <p>Monitor UHRS experiment status.</p>
+                <span class="arrow">→</span>
+            </div>
+
+            <div class="tool-card" data-card-id="latest-numbers">
+                <span class="tool-close">&#215;</span>
+                <h3>Latest Numbers</h3>
+                <p>View the most recent metrics.</p>
+                <span class="arrow">→</span>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="Charts">
+        <h2>Charts</h2>
+        <div class="chart-wrapper">
+            <canvas id="liftChart"></canvas>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <div id="foot">
+        <p>Contact WPSbS | Join WPSbS Discussion | Powered by bingDAT</p>
+    </div>
+</footer>
+
+<div id="popupOverlay" class="popup-overlay">
+    <div class="popup-box">
+        <p>Click Continue to proceed</p>
+        <div class="popup-actions">
+            <button id="continueBtn">Continue</button>
+            <button id="cancelBtn">Cancel</button>
+        </div>
+    </div>
+</div>
+<div id="settingsOverlay" class="popup-overlay">
+    <div class="popup-box">
+        <h3>Restore Cards</h3>
+        <div id="removedCardsList"></div>
+        <br>
+        <button id="restoreSelected">Restore Selected</button>
+        <button id="closeSettings">Close</button>
+    </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="scripting.js"></script>
+
+</body>
+</html>
